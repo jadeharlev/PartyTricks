@@ -5,6 +5,8 @@ Party Tricks is a four-player minigame rush with strategic elements currently in
 
 **Just interested in trying it? Jump to [How to Play](#how-to-play).**
 
+We also now have a website at [partytricks.party](https://partytricks.party) and a Steam page is in development!
+
 ## Overview
 
 Party Tricks is a party game that incorporates strategy so that anyone can win, not just those who have mastered the game's controls! Spend funds on power-ups from the shop for unique advantages in each minigame type; being the best at a particular minigame is good, but overall strategy is equally important to winning in this game. 
